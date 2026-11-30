@@ -3,7 +3,7 @@ import 'package:firebase_core/firebase_core.dart';
 
 /// Gemini model used by every AI feature (scan extraction, enrichment, brew
 /// suggestions).
-const geminiModelName = 'gemini-2.5-flash';
+const geminiModelName = 'gemini-3.8-flash';
 
 /// Whether AI features can run. They go through Firebase, so they are
 /// unavailable when the app started without it (see `main.dart`).
